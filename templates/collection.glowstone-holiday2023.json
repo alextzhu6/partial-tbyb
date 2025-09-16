@@ -1,0 +1,158 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "sections": {
+    "collection-header": {
+      "type": "collection-header",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": true
+      }
+    },
+    "dcdeca2b-ab2e-4516-9d5d-edbc1ebcd719": {
+      "type": "slideshow",
+      "blocks": {
+        "image_4eWgUB": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "top_subheading_color": "",
+            "title": "",
+            "special_title_color": "",
+            "subheading": "",
+            "special_text_color": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_position": "vertical-center horizontal-center",
+            "text_align": "left",
+            "mobile_text_position": "mobile-vertical-center mobile-horizontal-center",
+            "mobile_text_align": "left",
+            "image": "shopify:\/\/shop_images\/collection_desktop_bogo1.png",
+            "image_mobile": "shopify:\/\/shop_images\/Collection_mobile_bogo1.png",
+            "overlay_opacity": 0,
+            "focal_point": "center center",
+            "base_text_color": "#ffffff",
+            "title_size": 80,
+            "base_text_size": 24
+          }
+        }
+      },
+      "block_order": [
+        "image_4eWgUB"
+      ],
+      "settings": {
+        "use_img_banner": true,
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "replo_trust_icons_Rz3min": {
+      "type": "replo-trust-icons",
+      "settings": {
+      }
+    },
+    "advanced_content_Ctay8B": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_zL8Yrk": {
+          "type": "liquid",
+          "settings": {
+            "code": "<div style=\"display: flex; justify-content: center; text-align: center;\">\n    <div style=\"flex: 1; padding: 10px 0; font-weight: bold;\">Handmade to Order<\/div>\n    <div style=\"flex: 1; padding: 10px 0; font-weight: bold;\">Exotic Materials<\/div>\n    <div style=\"flex: 1; padding: 10px 0; font-weight: bold;\">Hundreds of Designs<\/div>\n<\/div>\n<div style=\"clear:both;\"><\/div>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_zL8Yrk"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "space_around": false
+      }
+    },
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "text": "",
+            "link": "",
+            "label": "",
+            "color_tint": "#e95454",
+            "color_tint_opacity": 8,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": true,
+        "space_below": false
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 3,
+            "rows_per_page": 20,
+            "mobile_flush_grid": true
+          }
+        }
+      },
+      "block_order": [
+        "product_grid"
+      ],
+      "settings": {
+        "title": "",
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "sidebar",
+        "enable_color_swatches": false,
+        "enable_sort": true,
+        "type_enable": false,
+        "subtitle_enable": true,
+        "subtitle_type": "two",
+        "custom_badge": "",
+        "load_more": false
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "dcdeca2b-ab2e-4516-9d5d-edbc1ebcd719",
+    "replo_trust_icons_Rz3min",
+    "advanced_content_Ctay8B",
+    "promo-grid",
+    "main-collection"
+  ]
+}

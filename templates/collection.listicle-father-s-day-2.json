@@ -1,0 +1,241 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "sections": {
+    "text_and_image_LWcTaf": {
+      "type": "text-and-image",
+      "custom_css": [
+        ".feature-row__text .h1 {font-size: 24px; \/* Adjust the font size as needed *\/}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Meteorite_Landscape.png",
+        "image_width": 600,
+        "subtitle": "",
+        "title": "A Ring That Tells His Story",
+        "text": "<p>Whether it's a fashion piece, an upgrade, or his first wedding band, he serves a ring that's one-of-a-kind just like him. <\/p><p>From hand-forged Damascus steel to million year old meteorite, you'll find a story in every ring. <\/p>",
+        "button_label": "Shop All Rings",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "right",
+        "divider": false
+      }
+    },
+    "replo_trust_icons_white_backg_WjtKCT": {
+      "type": "replo-trust-icons-white-backg",
+      "settings": {
+      }
+    },
+    "rich_text_pm48aQ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Aywhg6": {
+          "type": "heading",
+          "settings": {
+            "title": "5 Reasons to Buy Your Wedding Band from Patrick Adair Designs"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Aywhg6"
+      ],
+      "disabled": true,
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_and_image_GaNiE8": {
+      "type": "text-and-image",
+      "custom_css": [
+        ".feature-row__text .h1 {font-size: 24px; \/* Adjust the font size as needed *\/}",
+        ".feature-row__text .subheading {font-size: 28px; \/* Adjust the font size as needed *\/}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Untitled-2.png",
+        "image_width": 700,
+        "subtitle": "#1",
+        "title": "One-of-a-kind Handcrafted Designs",
+        "text": "<p>You deserve a ring that's more than just jewelry. Each ring is handcrafted to be a unique representation of the man who wears it. <\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "left",
+        "divider": false
+      }
+    },
+    "text_and_image_xYCfXG": {
+      "type": "text-and-image",
+      "custom_css": [
+        ".feature-row__text .h1 {font-size: 24px; \/* Adjust the font size as needed *\/}",
+        ".feature-row__text .subheading {font-size: 28px; \/* Adjust the font size as needed *\/}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Vertical_Groupshot.png",
+        "image_width": 700,
+        "subtitle": "#2",
+        "title": "Exotic Materials",
+        "text": "<p>Whether it’s hand-forged Damascus steel from Nevada, fossilized mammoth tooth from Siberia, or meteorite pulled from the Arctic Circle you’ll find a story in every ring.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "right",
+        "divider": false
+      }
+    },
+    "text_and_image_9XTPrK": {
+      "type": "text-and-image",
+      "custom_css": [
+        ".feature-row__text .h1 {font-size: 24px; \/* Adjust the font size as needed *\/}",
+        ".feature-row__text .subheading {font-size: 28px; \/* Adjust the font size as needed *\/}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Glowstone_Groupshot.png",
+        "image_width": 700,
+        "subtitle": "#3",
+        "title": "Hundreds of Customizable Designs",
+        "text": "<p>With hundreds of designs that are fully customizable, there is a perfect ring for everyone. <\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "left",
+        "divider": false
+      }
+    },
+    "text_and_image_ciVTF9": {
+      "type": "text-and-image",
+      "custom_css": [
+        ".feature-row__text .h1 {font-size: 24px; \/* Adjust the font size as needed *\/}",
+        ".feature-row__text .subheading {font-size: 28px; \/* Adjust the font size as needed *\/}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Perfect_fit.png",
+        "image_width": 700,
+        "subtitle": "#4",
+        "title": "The Perfect Size Everytime",
+        "text": "<p>With our free sizing kits, you're guaranteed to get a perfect size every time. <\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "right",
+        "divider": false
+      }
+    },
+    "text_and_image_HeDYVD": {
+      "type": "text-and-image",
+      "custom_css": [
+        ".feature-row__text .h1 {font-size: 24px; \/* Adjust the font size as needed *\/}",
+        ".feature-row__text .subheading {font-size: 28px; \/* Adjust the font size as needed *\/}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Opal_shot.png",
+        "image_width": 700,
+        "subtitle": "#5",
+        "title": "A Ring that will Last a Lifetime",
+        "text": "<p>Each ring is crafted to last. With a 100% satisfaction guarantee, you're guaranteed to get a ring you love that lasts a lifetime. <\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "left",
+        "divider": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "disabled": true,
+          "settings": {
+          }
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "disabled": true,
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 3,
+            "rows_per_page": 3,
+            "mobile_flush_grid": true
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "sidebar",
+        "enable_color_swatches": false,
+        "enable_sort": true
+      }
+    },
+    "replo_trust_icons_white_backg_f8LLfG": {
+      "type": "replo-trust-icons-white-backg",
+      "settings": {
+      }
+    },
+    "text_and_image_NJ76bR": {
+      "type": "text-and-image",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Women_s_Group_Shot_-_Beige_Back_Ground_v2.png",
+        "image_width": 700,
+        "subtitle": "",
+        "title": "Looking for Something Custom?",
+        "text": "<p>Designed by You. Crafted by Us.<\/p>",
+        "button_label": "Design Your Dream Wedding Ring",
+        "button_link": "shopify:\/\/pages\/concierge-shopping-experience",
+        "button_style": "secondary",
+        "align_text": "left",
+        "layout": "right",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "text_and_image_LWcTaf",
+    "replo_trust_icons_white_backg_WjtKCT",
+    "rich_text_pm48aQ",
+    "text_and_image_GaNiE8",
+    "text_and_image_xYCfXG",
+    "text_and_image_9XTPrK",
+    "text_and_image_ciVTF9",
+    "text_and_image_HeDYVD",
+    "collection-header",
+    "main-collection",
+    "replo_trust_icons_white_backg_f8LLfG",
+    "text_and_image_NJ76bR"
+  ]
+}

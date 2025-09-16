@@ -1,0 +1,58 @@
+<div class="variant-wrapper variant-wrapper--dropdown js custom_dropbtn" data-type="dropdown">
+  <label class="custom_label variant__label{% if option.name == 'Default' or option.name == 'Title' %} hidden-label{% endif %}{% unless variant_labels %} hidden-label{% endunless %}"
+    for="SingleOptionSelector-{{ section_id }}-{{ product.id }}-option-{{ forloop.index0 }}">
+    {{ option.name }}
+  </label>
+  {% if option.name != 'Style' %}
+  <span class="custom_tooltip tootip_icon">
+    <span class="custom_tooltip_label">   
+      {% if custom_variant_comment %}
+
+           {% assign variant_items = product.metafields.custom.variant_items.value %}
+            {% for var_item in variant_items.items %}
+                {% if var_item.name == option.name %}
+                  {{ var_item.comment }}
+                {% endif %}
+            {% endfor %}
+
+      {% else %}  
+          {% if option.name == 'Size' %}
+            {{ settings.size_tooltip }}
+          {% elsif option.name == 'Width' %}
+            {{ settings.width_tooltip }}
+          {% else %}
+            Select your U.S. Ring Size. If you do not know your size, request a free sizer.
+          {% endif %}
+       {% endif %} 
+      </span>
+  </span>
+  {% endif %} 
+
+  <div class="variant-input-wrap custom-select" data-index="option{{ forloop.index }}" data-handle="{{ option.name | handleize }}">
+    <select
+      form="{{ form_id }}"
+      data-variant-input
+      id="SingleOptionSelector-{{ section_id }}-{{ product.id }}-option-{{ forloop.index0 }}"
+      data-index="option{{ forloop.index }}">
+      {%- for value in option.values -%}
+        {%- liquid
+          assign variant_label_state = true
+          if product.options.size == 1
+            unless product.variants[forloop.index0].available
+              assign variant_label_state = false
+            endunless
+          endif
+        -%}
+        <option
+          value="{{ value | escape }}"
+          {% if option.selected_value == value %} selected="selected"{% endif %}
+          {% unless variant_label_state %} disabled="disabled"{% endunless %}
+          name="{{ option.name }}"
+          class="variant-input"
+          data-index="option{{ forloop.index }}">
+          {{ value }}
+        </option>
+      {%- endfor -%}
+    </select>
+  </div>
+</div>

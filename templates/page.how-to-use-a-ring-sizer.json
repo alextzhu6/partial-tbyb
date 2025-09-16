@@ -1,0 +1,139 @@
+{
+  "sections": {
+    "1f74983c-4686-4d55-be17-d1e31a293b01": {
+      "type": "rich-text",
+      "blocks": {
+        "template--14576336666706__1f74983c-4686-4d55-be17-d1e31a293b01-heading-1": {
+          "type": "heading",
+          "settings": {
+            "title": "How to Use a Ring Sizer"
+          }
+        }
+      },
+      "block_order": [
+        "template--14576336666706__1f74983c-4686-4d55-be17-d1e31a293b01-heading-1"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+      }
+    },
+    "51d605d7-6af7-41f0-aefd-959e1fe51de0": {
+      "type": "faq",
+      "blocks": {
+        "a9f53036-9509-41ae-befb-55c3eea80a13": {
+          "type": "rich-text",
+          "settings": {
+            "title": "How To Use A Ring Sizer",
+            "text": "<p>Among the many intimidating things online ring shopping presents is finding your ring size. How will you know a ring will fit without trying it on? Patrick Adair Designs offers a seamless and free way for you to find your ring size with our official PAD Ring Sizer. Read our helpful guide on how to use a ring sizer.<\/p><p><\/p><p>Sending your ring back for a resizing can be a frustrating experience. Placing an order with the size option \"Unsure - Send Ring Sizer First\" is the best way to find your ring size accurately without having to send it back for a size exchange. When you place an order with this option, a ring sizer gets shipped directly to your doorstep before we begin making your order. Not only are you able to find your ring sizer in the comfort of your own home, but we will also hold your place in our production line! Once you contact us with the size you need, we will update your order and begin production on your ring. <\/p>",
+            "align_text": "left"
+          }
+        },
+        "66c0f124-7c8b-4bed-b842-2d8c68d5cac6": {
+          "type": "rich-text",
+          "settings": {
+            "title": "How To Use A Ring Sizer - Step by Step",
+            "text": "<p>Our ring sizer is incredibly intuitive to use. Below are a few simple steps on how to use a ring sizer.<\/p><p>1. Place the sizer on the finger you wish to measure by looping the sizer through the hole and pulling on the end to form a loop.<\/p><p>2. Tighten the loop around your finger until it is snug.<\/p><p>3. Adjust the tightness of the loop until you find a size that is comfortable. There should be some resistance with the sizer when sliding it past your knuckle. If you experience no resistance, then you likely have a size that's too big.<\/p><p>Once you have found the right placement for the sizer, read what the arrow on the line indicates. The line on the right side of a number indicates a full size whereas the line on the left side of a number indicates a half size.<\/p><p>Have any additional questions on how to use a ring sizer? Check out our video tutorial below.<\/p>",
+            "align_text": "left"
+          }
+        }
+      },
+      "block_order": [
+        "a9f53036-9509-41ae-befb-55c3eea80a13",
+        "66c0f124-7c8b-4bed-b842-2d8c68d5cac6"
+      ],
+      "settings": {
+        "title": ""
+      }
+    },
+    "b3f6f4f4-c71d-456f-b367-dd91154871d8": {
+      "type": "featured-video",
+      "settings": {
+        "title": "",
+        "video_url": "https:\/\/www.youtube.com\/watch?v=qgGwrGCbxnU",
+        "divider": false
+      }
+    },
+    "ef9af9a6-5239-458c-82cf-268e13c2157f": {
+      "type": "faq",
+      "blocks": {
+        "e7f6213b-5807-4dce-89fe-4ee606602e01": {
+          "type": "rich-text",
+          "settings": {
+            "title": "How To Use A Ring Sizer - FAQs",
+            "text": "<p>Below are the most common questions that we get related to ring size. We'll go ahead and answer them and debunk any concerns you have to give you the most confidence in ordering the right size.<\/p>",
+            "align_text": "left"
+          }
+        },
+        "1b82c84c-f4c4-4622-8b4e-ae6d9462ba2e": {
+          "type": "question",
+          "settings": {
+            "title": "Can I measure my finger with a piece of string or a printable sizer?",
+            "text": "<p>Yes, but we highly recommend against these alternative methods as they can be unreliable and inaccurate.<\/p>"
+          }
+        },
+        "409709b9-5d01-4825-9ed2-bb7ffa065318": {
+          "type": "question",
+          "settings": {
+            "title": "Does a ring's width affect ring size?",
+            "text": "<p>No. it may affect how comfortable a ring feels on your finger, though. Most Patrick Adair Designs rings come standard in 8mm or 6mm width. Learn more about choosing the right <a href=\"https:\/\/patrickadairdesigns.com\/blogs\/blog\/mens-wedding-band-width\" target=\"_self\"><strong>wedding band width<\/strong><\/a>.<\/p>"
+          }
+        },
+        "1824b7c8-4725-4aab-84eb-ca8975edace4": {
+          "type": "question",
+          "settings": {
+            "title": "What does comfort fit mean?",
+            "text": "<p>Comfort fit rings are made to be more comfortable to wear. This is achieved by curving the inside of the ring slightly, which in turn makes it easier to take on and off. All Patrick Adair Designs rings come standard with a comfort fit. Learn more about <a href=\"https:\/\/patrickadairdesigns.com\/blogs\/blog\/comfort-fit-wedding-ring\" target=\"_self\"><strong>comfort fit wedding rings<\/strong><\/a>.<\/p>"
+          }
+        },
+        "05207a1b-c8f7-4507-9b49-ff95370a7816": {
+          "type": "question",
+          "settings": {
+            "title": "Do I need to order a half size up for comfort fit rings?",
+            "text": "<p>While some suggest to order half a size up if you are ordering a comfort fit ring, Patrick Adair Designs does NOT recommend this. We recommend to order your true size for the most accurate and comfortable fitting ring.<\/p>"
+          }
+        },
+        "adfd547c-1e98-4151-9b89-30f7f0201f95": {
+          "type": "question",
+          "settings": {
+            "title": "What should I do if I used the sizer and my ring doesn't fit?",
+            "text": "<p>Our ring sizer is meant to give you an accurate ring size, however, there are many outlying factors that could cause you to get the incorrect size. Human error, time of day, and temperature are just a few factors. When getting a ring sizer from us, we recommend to try on the sizer a few times a day during different times\/climates. In the unfortunate and unlikely scenario that your ring does not fit, please reach out to us to take advantage of our <a href=\"https:\/\/patrickadairdesigns.com\/pages\/warranty-and-return-policy\" target=\"_self\"><strong>free size exchange and lifetime warranty policies<\/strong><\/a><strong>.<\/strong><\/p>"
+          }
+        },
+        "5a6a1f95-2d8d-4f28-8955-382a60a87bc7": {
+          "type": "question",
+          "settings": {
+            "title": "I haven't received my ring sizer yet.",
+            "text": "<p>If you ordered a ring sizer from us and haven't received it within 10 days of your order being placed, please contact us at <a href=\"mailto:support@patrickadairdesigns.com\" target=\"_self\">support@patrickadairdesigns.com<\/a> and we will issue you a new sizer ASAP!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "e7f6213b-5807-4dce-89fe-4ee606602e01",
+        "1b82c84c-f4c4-4622-8b4e-ae6d9462ba2e",
+        "409709b9-5d01-4825-9ed2-bb7ffa065318",
+        "1824b7c8-4725-4aab-84eb-ca8975edace4",
+        "05207a1b-c8f7-4507-9b49-ff95370a7816",
+        "adfd547c-1e98-4151-9b89-30f7f0201f95",
+        "5a6a1f95-2d8d-4f28-8955-382a60a87bc7"
+      ],
+      "settings": {
+        "title": ""
+      }
+    }
+  },
+  "order": [
+    "1f74983c-4686-4d55-be17-d1e31a293b01",
+    "main",
+    "51d605d7-6af7-41f0-aefd-959e1fe51de0",
+    "b3f6f4f4-c71d-456f-b367-dd91154871d8",
+    "ef9af9a6-5239-458c-82cf-268e13c2157f"
+  ]
+}
